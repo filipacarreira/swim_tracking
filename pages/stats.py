@@ -79,9 +79,10 @@ def show():
         padding   = (y_vals.max()-y_vals.min())*0.15 + 1
         tick_vals = np.linspace(y_vals.min()-padding*0.5, y_vals.max()+padding*0.5, 6)
 
+        r,g,b = int(color[1:3],16), int(color[3:5],16), int(color[5:7],16)
         fig = go.Figure()
         fig.add_trace(go.Scatter(x=evo["date"], y=evo["time_seconds"],
-            fill="tozeroy", fillcolor=f"{color}11",
+            fill="tozeroy", fillcolor=f"rgba({r},{g},{b},0.07)",
             line=dict(width=0), showlegend=False, hoverinfo="skip"))
         fig.add_trace(go.Scatter(
             x=evo["date"], y=evo["time_seconds"], mode="lines+markers",
