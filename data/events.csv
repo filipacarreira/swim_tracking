@@ -44,3 +44,4 @@ event_id,tournament_id,distance,stroke,event_type,time_seconds,time_display,cate
 43,8,200m,Medley,Individual,170.57,2:50.57,2,2,
 44,8,50m,Freestyle,Individual,29.32,29.32,1,1,
 45,8,100m,Freestyle,Relay,66.52,1:06.52,2,5,
+46,9,50m,Freestyle,Relay,30.11,30.11,8,13,
