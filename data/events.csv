@@ -47,3 +47,4 @@ event_id,tournament_id,distance,stroke,event_type,time_seconds,time_display,cate
 46,9,50m,Freestyle,Relay,30.11,30.11,8,13,
 47,9,50m,Backstroke,Relay,35.96,35.96,8,16,Escorreguei no salto
 48,9,50m,Backstroke,Individual,33.92,33.92,4,6,
+49,9,100m,Freestyle,Individual,65.02,1:05.02,3,6,
