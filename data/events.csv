@@ -49,3 +49,4 @@ event_id,tournament_id,distance,stroke,event_type,time_seconds,time_display,cate
 48,9,50m,Backstroke,Individual,33.92,33.92,4,6,
 49,9,100m,Freestyle,Individual,65.02,1:05.02,3,6,
 50,9,200m,Medley,Individual,172.3,2:52.30,5,11,
+51,10,100m,Freestyle,Individual,64.41,1:04.41,1,2,
