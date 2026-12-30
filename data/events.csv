@@ -50,3 +50,4 @@ event_id,tournament_id,distance,stroke,event_type,time_seconds,time_display,cate
 49,9,100m,Freestyle,Individual,65.02,1:05.02,3,6,
 50,9,200m,Medley,Individual,172.3,2:52.30,5,11,
 51,10,100m,Freestyle,Individual,64.41,1:04.41,1,2,
+52,10,50m,Butterfly,Individual,33.83,33.83,1,2,
