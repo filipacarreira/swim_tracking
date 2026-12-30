@@ -52,3 +52,4 @@ event_id,tournament_id,distance,stroke,event_type,time_seconds,time_display,cate
 51,10,100m,Freestyle,Individual,64.41,1:04.41,1,2,
 52,10,50m,Butterfly,Individual,33.83,33.83,1,2,
 53,10,50m,Freestyle,Individual,28.99,28.99,1,2,
+54,10,50m,Backstroke,Individual,33.92,33.92,1,1,"Fui mais devagar, que nao tinha competição"
